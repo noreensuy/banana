@@ -1,0 +1,6 @@
+{
+  "name": "Diverge",
+  "description": "An elegant music exploration app that analyzes your sonic territories, maps your discovery zones, and curates bespoke classical, ambient, and avant-garde soundscapes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
